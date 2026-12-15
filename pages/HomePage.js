@@ -1,4 +1,4 @@
-const { expect, errors } = require('@playwright/test');
+const { expect } = require('@playwright/test');
 const { BasePage } = require('./BasePage');
 
 class HomePage extends BasePage {
@@ -29,15 +29,15 @@ class HomePage extends BasePage {
       if (!(await this.storePicker.isVisible())) await this.store.click({ timeout: 5000 });
       await this.storePicker.fill(name, { timeout: 5000 });
       await option.click({ timeout: 5000 });
+      await expect(this.store).toHaveText(new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g, '\\      await option.click({ timeout: 5000 });')), { timeout: 8000 });
     };
     try {
       await select();
     } catch (error) {
-      if (!(error instanceof errors.TimeoutError) || contactDismissals === 0) throw error;
-      // Dismissing the contact form can close the picker and discard its search.
+      if (contactDismissals === 0) throw error;
+      // The contact form can interrupt selection before the store label updates.
       await select();
     }
-    await expect(this.store).toHaveText(new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   }
 
   async selectProductCategory(category) {
