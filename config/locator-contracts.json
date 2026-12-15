@@ -1,0 +1,10 @@
+{
+  "landing": {"role": "heading", "name": "Browse Catalog"},
+  "search": {"placeholder": "Search laptops, printers…"},
+  "storePicker": {"role": "textbox", "name": "Select store", "resultRole": "option"},
+  "productDetails": {"role": "button", "name": "View Details"},
+  "cart": {"role": "button", "name": "Shopping cart", "aria-label": "Shopping cart"},
+  "guestCheckout": {"role": "dialog", "text": "Authentication Required"},
+  "phone": {"placeholder": "Enter your phone number", "type": "tel"},
+  "voice": {"launcher": "Talk to AISA", "frameTitle": "AISA voice assistant", "allow": "microphone; camera; autoplay"}
+}

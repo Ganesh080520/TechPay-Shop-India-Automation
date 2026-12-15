@@ -1,13 +1,24 @@
 {
-  "name": "techpay-automation",
+  "name": "techpay-india-qa-2026",
   "version": "1.0.0",
-  "description": "E2E Test Automation",
-  "main": "index.js",
-  "scripts": { 
-    "test:e2e": "playwright test",
+  "description": "TechPay India storefront QA automation",
+  "scripts": {
+    "test:e2e": "playwright test tests/e2e",
     "test:e2e:headed": "playwright test --headed",
     "test:e2e:debug": "playwright test --debug",
-    "test:e2e:report": "playwright show-report"},
+    "test:e2e:report": "playwright show-report",
+    "check": "node scripts/check-project.js",
+    "test": "playwright test",
+    "test:smoke": "playwright test tests/smoke",
+    "test:functional": "playwright test tests/functional",
+    "test:regression": "playwright test tests/regression",
+    "test:ui": "playwright test tests/ui",
+    "test:accessibility": "playwright test tests/accessibility",
+    "test:voice": "playwright test tests/voice-ai",
+    "test:unit": "playwright test tests/unit",
+    "audit:dom": "node scripts/inspect-dom.js",
+    "report": "playwright show-report"
+  },
   "keywords": [
     "playwright",
     "automation",
@@ -19,7 +30,9 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.62.1",
     "@types/node": "^26.1.2"
-  }
+  },
+  "private": true
 }

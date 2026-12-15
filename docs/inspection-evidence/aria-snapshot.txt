@@ -1,0 +1,215 @@
+- banner:
+  - button "Logo":
+    - img "Logo"
+  - text: Laptops Desktops Printers Accessories Peripherals
+  - img
+  - textbox "Search laptops, printers…"
+  - button "Your store AADI COMPUTECH - Sec -14":
+    - img
+    - paragraph: Your store
+    - paragraph: AADI COMPUTECH - Sec -14
+    - img
+  - button "Shopping cart":
+    - img "Shopping cart"
+  - text: "0"
+  - button "Profile Icon":
+    - img "Profile Icon"
+  - img
+- main:
+  - img "Techpay Banner"
+  - heading "Browse by category" [level=2]
+  - button "See all"
+  - button "Laptops Laptops Browse models":
+    - img "Laptops"
+    - paragraph: Laptops
+    - paragraph: Browse models
+  - button "Desktops Desktops Browse models":
+    - img "Desktops"
+    - paragraph: Desktops
+    - paragraph: Browse models
+  - button "Printers Printers Browse models":
+    - img "Printers"
+    - paragraph: Printers
+    - paragraph: Browse models
+  - button "Peripherals Peripherals Browse items":
+    - img "Peripherals"
+    - paragraph: Peripherals
+    - paragraph: Browse items
+  - button "Accessories Accessories Browse items":
+    - img "Accessories"
+    - paragraph: Accessories
+    - paragraph: Browse items
+  - heading "Browse Catalog" [level=2]
+  - paragraph: Filters
+  - paragraph: Category-specific filters update when you switch categories.
+  - radiogroup:
+    - radio [checked]
+    - img
+    - radio
+    - img
+  - radiogroup:
+    - radio "In Store (53)"
+    - paragraph: In Store (53)
+    - radio "All Products (57)" [checked]
+    - paragraph: All Products (57)
+  - button "In Store Inventory HP Chromebook 11a-na0002MU (2E4N0PA#ACJ) HP Chromebook 11a-na0002MU (2E4N0PA#ACJ) No reviews yet The HP Chromebook 11a-na0002MU is a modern Chromebook built for simplicity and cloud integration. 2E4N0PA#ACJ ₹ 25,451.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Chromebook 11a-na0002MU (2E4N0PA#ACJ)"
+    - paragraph: HP Chromebook 11a-na0002MU (2E4N0PA#ACJ)
+    - text: No reviews yet
+    - paragraph: The HP Chromebook 11a-na0002MU is a modern Chromebook built for simplicity and cloud integration.
+    - paragraph: 2E4N0PA#ACJ
+    - paragraph: ₹ 25,451.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Chromebook 14a-na1004TU (5C5M4PA#ACJ) HP Chromebook 14a-na1004TU (5C5M4PA#ACJ) No reviews yet The HP Chromebook 14a-na1004TU is a modern Chromebook built for simplicity and cloud integration. 5C5M4PA#ACJ ₹ 30,001.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Chromebook 14a-na1004TU (5C5M4PA#ACJ)"
+    - paragraph: HP Chromebook 14a-na1004TU (5C5M4PA#ACJ)
+    - text: No reviews yet
+    - paragraph: The HP Chromebook 14a-na1004TU is a modern Chromebook built for simplicity and cloud integration.
+    - paragraph: 5C5M4PA#ACJ
+    - paragraph: ₹ 30,001.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Chromebook 11MK G9 Education Edition (7D2W3PC#ACJ) HP Chromebook 11MK G9 Education Edition (7D2W3PC#ACJ) 4.2 (68) The HP Chromebook 11MK G9 Education Edition is a modern Chromebook built for simplicity and cloud integration. 7D2W3PC#ACJ ₹ 34,554.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Chromebook 11MK G9 Education Edition (7D2W3PC#ACJ)"
+    - paragraph: HP Chromebook 11MK G9 Education Edition (7D2W3PC#ACJ)
+    - img
+    - text: 4.2 (68)
+    - paragraph: The HP Chromebook 11MK G9 Education Edition is a modern Chromebook built for simplicity and cloud integration.
+    - paragraph: 7D2W3PC#ACJ
+    - paragraph: ₹ 34,554.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Chromebook 11MK G9 Education Edition (7D2W1PC#ACJ) HP Chromebook 11MK G9 Education Edition (7D2W1PC#ACJ) 4.2 (68) The HP Chromebook 11MK G9 Education Edition is a modern Chromebook built for simplicity and cloud integration. 7D2W1PC#ACJ ₹ 37,241.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Chromebook 11MK G9 Education Edition (7D2W1PC#ACJ)"
+    - paragraph: HP Chromebook 11MK G9 Education Edition (7D2W1PC#ACJ)
+    - img
+    - text: 4.2 (68)
+    - paragraph: The HP Chromebook 11MK G9 Education Edition is a modern Chromebook built for simplicity and cloud integration.
+    - paragraph: 7D2W1PC#ACJ
+    - paragraph: ₹ 37,241.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Laptop 15-fc0805AU (D49D1PA#ACJ) HP Laptop 15-fc0805AU (D49D1PA#ACJ) No reviews yet The HP Laptop 15-fc0805AU is a reliable laptop for everyday computing. D49D1PA#ACJ ₹ 49,631.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Laptop 15-fc0805AU (D49D1PA#ACJ)"
+    - paragraph: HP Laptop 15-fc0805AU (D49D1PA#ACJ)
+    - text: No reviews yet
+    - paragraph: The HP Laptop 15-fc0805AU is a reliable laptop for everyday computing.
+    - paragraph: D49D1PA#ACJ
+    - paragraph: ₹ 49,631.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Laptop 15-fd0624TU (BV2W3PA#ACJ) HP Laptop 15-fd0624TU (BV2W3PA#ACJ) 1.0 (1) The HP Laptop 15-fd0624TU is a reliable laptop for everyday computing. BV2W3PA#ACJ ₹ 52,055.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Laptop 15-fd0624TU (BV2W3PA#ACJ)"
+    - paragraph: HP Laptop 15-fd0624TU (BV2W3PA#ACJ)
+    - img
+    - text: 1.0 (1)
+    - paragraph: The HP Laptop 15-fd0624TU is a reliable laptop for everyday computing.
+    - paragraph: BV2W3PA#ACJ
+    - paragraph: ₹ 52,055.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Laptop 14-ep0385TU (C21ZCPA#ACJ) HP Laptop 14-ep0385TU (C21ZCPA#ACJ) 3.9 (9) The HP Laptop 14-ep0385TU is a reliable laptop for everyday computing. C21ZCPA#ACJ ₹ 73,265.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Laptop 14-ep0385TU (C21ZCPA#ACJ)"
+    - paragraph: HP Laptop 14-ep0385TU (C21ZCPA#ACJ)
+    - img
+    - text: 3.9 (9)
+    - paragraph: The HP Laptop 14-ep0385TU is a reliable laptop for everyday computing.
+    - paragraph: C21ZCPA#ACJ
+    - paragraph: ₹ 73,265.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Laptop 14-ep1150TU (C72QGPA#ACJ) HP Laptop 14-ep1150TU (C72QGPA#ACJ) 5.0 (2) The HP Laptop 14-ep1150TU is a reliable laptop for everyday computing. C72QGPA#ACJ ₹ 73,871.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Laptop 14-ep1150TU (C72QGPA#ACJ)"
+    - paragraph: HP Laptop 14-ep1150TU (C72QGPA#ACJ)
+    - img
+    - text: 5.0 (2)
+    - paragraph: The HP Laptop 14-ep1150TU is a reliable laptop for everyday computing.
+    - paragraph: C72QGPA#ACJ
+    - paragraph: ₹ 73,871.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP OmniPad Detachable 12-m003QU (DN1W5PA#ACJ) HP OmniPad Detachable 12-m003QU (DN1W5PA#ACJ) No reviews yet The HP OmniPad Detachable 12-m003QU is a reliable laptop for everyday computing. DN1W5PA#ACJ ₹ 76,987.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP OmniPad Detachable 12-m003QU (DN1W5PA#ACJ)"
+    - paragraph: HP OmniPad Detachable 12-m003QU (DN1W5PA#ACJ)
+    - text: No reviews yet
+    - paragraph: The HP OmniPad Detachable 12-m003QU is a reliable laptop for everyday computing.
+    - paragraph: DN1W5PA#ACJ
+    - paragraph: ₹ 76,987.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP OmniBook 5 Laptop 16-ba1789TU (BG1P2PA#ACJ) HP OmniBook 5 Laptop 16-ba1789TU (BG1P2PA#ACJ) 4.1 (50) The HP OmniBook 5 Laptop 16-ba1789TU is a professional business laptop designed for enterprise productivity. BG1P2PA#ACJ ₹ 82,596.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP OmniBook 5 Laptop 16-ba1789TU (BG1P2PA#ACJ)"
+    - paragraph: HP OmniBook 5 Laptop 16-ba1789TU (BG1P2PA#ACJ)
+    - img
+    - text: 4.1 (50)
+    - paragraph: The HP OmniBook 5 Laptop 16-ba1789TU is a professional business laptop designed for enterprise productivity.
+    - paragraph: BG1P2PA#ACJ
+    - paragraph: ₹ 82,596.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP Laptop 15-fd0883TU (D0NZ5PA#ACJ) HP Laptop 15-fd0883TU (D0NZ5PA#ACJ) No reviews yet The HP Laptop 15-fd0883TU is a reliable laptop for everyday computing. D0NZ5PA#ACJ ₹ 84,662.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP Laptop 15-fd0883TU (D0NZ5PA#ACJ)"
+    - paragraph: HP Laptop 15-fd0883TU (D0NZ5PA#ACJ)
+    - text: No reviews yet
+    - paragraph: The HP Laptop 15-fd0883TU is a reliable laptop for everyday computing.
+    - paragraph: D0NZ5PA#ACJ
+    - paragraph: ₹ 84,662.00
+    - button "View Details"
+    - button "Compare"
+  - button "In Store Inventory HP OmniBook 3 Laptop 14-hy0030AU (D88PPPA#ACJ) HP OmniBook 3 Laptop 14-hy0030AU (D88PPPA#ACJ) 4.2 (580) The HP OmniBook 3 Laptop 14-hy0030AU is a professional business laptop designed for enterprise productivity. D88PPPA#ACJ ₹ 88,501.00 View Details Compare":
+    - img
+    - paragraph: In Store Inventory
+    - img "HP OmniBook 3 Laptop 14-hy0030AU (D88PPPA#ACJ)"
+    - paragraph: HP OmniBook 3 Laptop 14-hy0030AU (D88PPPA#ACJ)
+    - img
+    - text: 4.2 (580)
+    - paragraph: The HP OmniBook 3 Laptop 14-hy0030AU is a professional business laptop designed for enterprise productivity.
+    - paragraph: D88PPPA#ACJ
+    - paragraph: ₹ 88,501.00
+    - button "View Details"
+    - button "Compare"
+  - button [disabled]:
+    - img
+  - button [disabled]:
+    - img
+  - button "1"
+  - button "2"
+  - button "3"
+  - button "4"
+  - button "5"
+  - button:
+    - img
+  - button:
+    - img
+- contentinfo:
+  - paragraph: Powered By
+  - img "TechPay"
+  - link "Cookie Policy":
+    - /url: https://techpay.ai/cookie-policy/
+  - link "Terms of Use":
+    - /url: https://techpay.ai/terms-and-conditions/
+  - paragraph: © 2026 TechPay.ai All rights reserved.
+- button "Talk to AISA"

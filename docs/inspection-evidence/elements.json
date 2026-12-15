@@ -1,0 +1,650 @@
+[
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "a",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "a",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "a",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "a",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "a",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "input",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": "Search laptops, printers…",
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": "Shopping cart",
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "radiogroup",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "input",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "radio",
+    "visible": true
+  },
+  {
+    "tag": "input",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "radio",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "radiogroup",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "input",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "radio",
+    "visible": true
+  },
+  {
+    "tag": "input",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "radio",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "button",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "a",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "a",
+    "role": null,
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": true
+  },
+  {
+    "tag": "button",
+    "role": null,
+    "title": "Talk to AISA",
+    "ariaLabel": "Talk to AISA",
+    "placeholder": null,
+    "type": "button",
+    "visible": true
+  },
+  {
+    "tag": "div",
+    "role": "presentation",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": false
+  },
+  {
+    "tag": "div",
+    "role": "listbox",
+    "title": null,
+    "ariaLabel": null,
+    "placeholder": null,
+    "type": null,
+    "visible": false
+  }
+]
